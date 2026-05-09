@@ -1,0 +1,62 @@
+{
+  "fetched_at": "2026-05-09T19:21:18.754078+00:00",
+  "phase": {
+    "block": 8148032,
+    "cycle_length": 524,
+    "cycle_index": 15549,
+    "cycle_block_index": 356,
+    "phase_name": "Submission",
+    "phase_index": 4,
+    "phase_start_block": 8148018,
+    "phase_end_block": 8148117,
+    "blocks_into_phase": 14,
+    "blocks_remaining_in_phase": 85
+  },
+  "blocks_until_next_phase": {
+    "Distribute": [
+      8148200,
+      8148219,
+      168
+    ],
+    "Train": [
+      8148220,
+      8148519,
+      188
+    ],
+    "MinerCommit1": [
+      8148520,
+      8148530,
+      488
+    ],
+    "MinerCommit2": [
+      8148531,
+      8148541,
+      499
+    ],
+    "Submission": [
+      8148542,
+      8148641,
+      510
+    ],
+    "Validate": [
+      8148118,
+      8148127,
+      86
+    ],
+    "Merge": [
+      8148128,
+      8148177,
+      96
+    ],
+    "ValidatorCommit1": [
+      8148178,
+      8148188,
+      146
+    ],
+    "ValidatorCommit2": [
+      8148189,
+      8148199,
+      157
+    ]
+  }
+}
